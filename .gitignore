@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Generated outputs
+outputs/
+
+# Large model files
+models/*.bin
+models/*.safetensors
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/

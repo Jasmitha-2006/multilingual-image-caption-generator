@@ -1,0 +1,25 @@
+# Multilingual Image Caption Generator — dependencies
+# Tested with Python 3.11
+
+# --- Core UI ---------------------------------------------------------------
+streamlit==1.38.0
+
+# --- Deep learning (PyTorch, NOT TensorFlow) --------------------------------
+torch==2.4.1
+torchvision==0.19.1
+
+# --- Hugging Face stack ------------------------------------------------------
+transformers==4.44.2
+sentencepiece==0.2.0
+accelerate==0.34.2
+huggingface-hub==0.24.6
+
+# --- Image handling ----------------------------------------------------------
+Pillow==10.4.0
+numpy==1.26.4
+
+# --- Text-to-speech ------------------------------------------------------------
+gTTS==2.5.3
+
+# --- PDF generation ------------------------------------------------------------
+reportlab==4.2.2
